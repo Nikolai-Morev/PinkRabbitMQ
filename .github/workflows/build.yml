@@ -17,6 +17,7 @@ on:
       postfix:
         required: true
         type: string
+  workflow_dispatch:
 
 env:
   VERSION: 2.2.0.${{github.run_number}}
